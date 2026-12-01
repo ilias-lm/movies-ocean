@@ -75,7 +75,7 @@ movies-ocean/
 
 ## Author
 
-**YSK**: DUT Informatique student at ESTK (École Supérieure de Technologie de Kénitra), Morocco.
+Ysk
 
 ## Disclaimer
 
