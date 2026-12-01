@@ -25,7 +25,19 @@ Movies Ocean is a movie streaming website built with HTML, CSS, JavaScript, PHP 
 
 > Add screenshots here (home page, movie page, admin panel, chatbot).
 >
-> `![Home page](screenshots/home.png)`
+> ## Screenshots
+
+### Home page
+![Home page](screenshots/home.png)
+
+### Movie page
+![Movie page](screenshots/movie.png)
+
+### Admin panel
+![Admin panel](screenshots/admin.png)
+
+### Chatbot
+![Chatbot](screenshots/chatbot.png)
 
 ## Installation
 
