@@ -1,6 +1,6 @@
 # 🌊 Movies Ocean
 
-Movies Ocean is a movie streaming website built with HTML, CSS, JavaScript, PHP and MySQL, with an AI-assisted chatbot (Python). It was developed as the project for my internship (stage d'observation) at 1erSysteme.
+Movies Ocean is a movie streaming website built with HTML, CSS, JavaScript, PHP and MySQL, with an AI-assisted chatbot (Python). It was developed as a project for my internship at 1erSysteme.
 
 ## Features
 
