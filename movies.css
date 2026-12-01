@@ -1,0 +1,53 @@
+body{
+  background: url("Man\ Watching\ Screens.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment:fixed;
+}
+
+.posters1,
+.posters2,
+.posters3 {
+  display: flex;
+  gap: 90px;
+  flex-wrap: wrap;
+  padding: 200px 20px 30px 20px;
+}
+
+.posters1 img,
+.posters2 img,
+.posters3 img {
+  width: 300px;
+  border-radius: 8px;
+  display: block;
+  transition:
+    filter 0.3s ease,
+    transform 0.2s ease;
+}
+.posters1 img:hover,
+.posters2 img:hover,
+.posters3 img:hover {
+  filter: grayscale(35%);
+  transform: scale(1.05);
+}
+.navbar{
+  backdrop-filter: blur(20px);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+.posters-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(296px,1fr));
+  gap: 50px;
+  padding: 17px;
+  margin-top: 140px;
+}
+
+.posters-grid img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.25s ease;
+}
+
+.posters-grid img:hover {
+  transform: scale(1.05);
+}

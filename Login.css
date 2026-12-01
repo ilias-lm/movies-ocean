@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Jost", sans-serif;
+  background: url(End.png);
+  background-size: cover;
+}
+.login {
+  background: linear-gradient(#00d2ff, #22a6b3, #0c6b7a, #0a3d62);
+  width: 400px;
+  height: 570px;
+  border-radius: 3mm;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: transparent;
+  text-align: center;
+}
+h1 {
+  color: aliceblue;
+}
+.input .label1,
+.input .label2{
+  display: block;
+  text-align: left;
+  margin-left: 40px;
+  margin-top:2rem ;
+  color: aliceblue;
+}
+.input .mail {
+  border-color: rgb(176, 176, 199);
+  outline-color: white;
+  background: transparent;
+  border-radius: 4px;
+  padding: 10px;
+  width: 7.9cm;
+  height: 0.6cm;
+  margin: 0.4rem 2rem 1.2rem;
+  color: aliceblue;
+}
+.input .password {
+  border-color: rgb(176, 176, 199);
+  outline-color: white;
+  background: transparent;
+  border-radius: 4px;
+  padding: 10px;
+  width: 7.9cm;
+  height: 0.6cm;
+  margin: 0.4rem 2rem 1.2rem;
+  color: aliceblue;
+}
+button {
+  border: none;
+  outline: none;
+  border-radius: 100px;
+  padding: 10px;
+  color: white;
+  background: linear-gradient(to right, #00d2ff, #22a6b3, #0c6b7a, #0a3d62);
+  margin: 2rem;
+  width: 300px;
+  height: 1.5cm;
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+p {
+  color: aliceblue;
+}
+a {
+  color: rgb(11, 120, 209);
+  font-weight: bolder;
+}
+.input ::placeholder {
+  color: aliceblue;
+}
+.login-logo {
+  width: 60px;
+  height: 60px;
+  display: block;
+  margin: 0 auto 12px auto;
+}
+.error-message {
+  color: red;
+  margin: 0 0 1rem;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: medium;
+  font-weight: 600;
+  animation: fadeOut 3s ease-in;
+}

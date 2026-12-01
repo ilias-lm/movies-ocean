@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up | Movies Ocean</title>
+    <link rel="stylesheet" href="signup.css" />
+  </head>
+  <body>
+    <div class="signup">
+      <form action="signup.php" method="post" class="input">
+        <img
+          src="movies-ocean-icon-white.png"
+          alt="Movies Ocean"
+          class="login-logo"
+        />
+        <h1>Sign up</h1>
+        <label for="username" class="label1">Username</label><br />
+        <input
+          type="text"
+          class="username"
+          placeholder="Username"
+          name="username"
+          required
+        /><br />
+        <label for="mail" class="label2">Email address</label><br />
+        <input
+          type="email"
+          class="mail"
+          placeholder="Email address"
+          name="e-mail"
+          required
+        /><br />
+        <label for="password" class="label3">Password</label><br />
+        <input
+          type="password"
+          class="password"
+          placeholder="Password"
+          name="mdp"
+          required
+        /><br />
+        <p class="already">
+          Already have an account ? <a href="Login.html" class="log">Login</a>
+        </p>
+        <br />
+        <button type="submit">Sign In</button>
+      </form>
+    </div>
+    <script src="movies-database.js"></script>
+    <script src="search-results.js"></script>
+  </body>
+</html>

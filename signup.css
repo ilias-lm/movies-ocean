@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "Jost", sans-serif;
+  background: url(End.png);
+}
+.signup {
+  background: linear-gradient(#00d2ff, #22a6b3, #0c6b7a, #0a3d62);
+  width: 465px;
+  height: 655px;
+  border-radius: 3mm;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: transparent;
+}
+h1 {
+  color: aliceblue;
+}
+.input .label1,
+.input .label2,
+.input .label3 {
+  display: block;
+  text-align: left;
+  margin-left: 2rem;
+  margin-top: 0.5rem;
+  color: aliceblue;
+}
+.input .username,
+.input .mail,
+.input .password {
+  border-color: rgb(176, 176, 199);
+  outline-color: white;
+  background: transparent;
+  border-radius: 4px;
+  padding: 10px;
+  width: 7.9cm;
+  height: 0.6cm;
+  margin: 0.5rem 2rem 1.5rem;
+  color: aliceblue;
+}
+.input ::placeholder {
+  color: aliceblue;
+}
+button {
+  border: none;
+  outline: none;
+  border-radius: 100px;
+  padding: 10px;
+  color: white;
+  background: linear-gradient(to right, #00d2ff, #22a6b3, #0c6b7a, #0a3d62);
+  margin: 1rem;
+  width: 300px;
+  height: 1.5cm;
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.login-logo {
+  width: 60px;
+  height: 60px;
+  display: block;
+  margin: 0 auto 12px auto;
+}
+.already {
+  color: white;
+  margin-top: 1rem;
+}
+.log {
+  color: rgb(11, 120, 209);
+  font-weight: bolder;
+}

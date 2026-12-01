@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Movies Ocean</title>
+    <link rel="stylesheet" href="Login.css" />
+  </head>
+  <body>
+    <div class="login">
+      <form class="input" action="login.php" method="POST">
+        <img
+          src="movies-ocean-icon-white.png"
+          alt="Movies Ocean"
+          class="login-logo"
+        />
+        <h1>Login</h1>
+        <p id="loginError" class="error-message" style="display: none">
+          Incorrect email or password.
+        </p>
+        <label for="mail" class="label1">Email address</label><br />
+        <input
+          type="email"
+          id="mail"
+          name="e-mail"
+          class="mail"
+          placeholder="Email address"
+          required
+        /><br />
+        <label for="password" class="label2">Password</label><br />
+        <input
+          type="password"
+          id="password"
+          name="mdp"
+          class="password"
+          placeholder="Password"
+          required
+        /><br />
+        <p>Don't have an account ? <a href="signup.html">Sign in</a></p>
+        <button type="submit" id="submit">Log in</button>
+      </form>
+    </div>
+    <script src="movies-database.js"></script>
+    <script src="search-results.js"></script>
+    <script>
+      const params = new URLSearchParams(window.location.search);
+      if (params.get("error") === "1") {
+        document.getElementById("loginError").style.display = "block";
+      }
+    </script>
+  </body>
+</html>

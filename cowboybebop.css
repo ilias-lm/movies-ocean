@@ -1,0 +1,148 @@
+/*.container{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4rem;
+  padding:2rem;
+  background-image: 
+    linear-gradient(to top,rgba(0,0,0,0.7), rgba(0, 0, 0, 0.2)),
+  background: url("cobop.png");
+  background-size: cover;
+  height: 100vh; 
+}*/
+body{
+    background-color: black;
+}
+.container {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;  
+  gap: 4rem;
+  padding: 2rem;
+  height: 100vh;
+}
+
+.container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('cobop.png')no-repeat center/cover;
+  transform: scaleX(-1);
+  z-index: -1;
+}
+.poster img{
+width: 240px;
+border-radius: 8px;
+}
+.header .tags{
+  display: flex;
+  gap: 20px;
+  margin-top: 0.3cm;
+}
+.content{
+  flex:1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.content img {
+  width: 50px;
+  border-radius: 8px;
+}
+.content h1 {
+  color: rgb(250, 250, 250);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: left;
+  max-width: 50%;
+}
+.content #p1 {
+  color: black;
+  background-color: white;
+  border-radius: 4px;
+  padding: 3px;
+  font-weight: bolder;
+}
+.content #p2 {
+  color: black;
+  background-color: white;
+  border-radius: 4px;
+  padding: 3px;
+  font-weight: bolder;
+}
+.content #p3 {
+  color: black;
+  background-color: white;
+  border-radius: 4px;
+  padding: 4px;
+  font-weight: bolder;
+}
+.content #p4 {
+  max-width: 45%;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  line-height: 1.5;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.content .btn {
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  text-decoration: none;
+  padding:1.2rem 1.5rem ;
+  
+  border-radius: 40px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+.content .btn-accent{
+  color: white;
+  background-color: rgb(95, 9, 9);
+}
+.content .btn-secondary{
+  color: rgb(95, 9, 9);
+  background-color: white;
+}
+#watch-button:hover {
+  background-color: rgb(66, 5, 5);
+}
+
+#watch-tariler:hover {
+  background-color: rgb(181, 190, 198)
+  
+}
+.play-icon {
+  color: white;
+  font-size: 26.8px !important;
+}
+i {
+  text-align: center;
+}
+.footer{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.cb-gif {
+  width: 100px;
+  position: absolute;
+  top: -140%;
+  right: 90%;
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+.cbb-gif {
+  width: 200px;
+  position: absolute;
+  top: -380%;
+  left: 400%;
+}
+.pic{
+  padding-top: 13vh;
+}
